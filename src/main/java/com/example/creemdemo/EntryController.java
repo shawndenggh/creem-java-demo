@@ -5,7 +5,6 @@ import com.example.creemdemo.model.CreemCreateCustomerBillingParams;
 import com.example.creemdemo.model.CreemCustomer;
 import com.example.creemdemo.model.CreemCustomerBilling;
 import com.example.creemdemo.model.CreemProduct;
-import com.fasterxml.jackson.core.JsonProcessingException;
 import jakarta.annotation.Resource;
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -48,7 +47,7 @@ public class EntryController {
 
     @GetMapping("/customers")
     @ResponseBody
-    public CreemCustomer getCustomerByEmail() throws JsonProcessingException {
+    public CreemCustomer getCustomerByEmail() {
         RestClient restClient = ApiClient.create(creemProperties.getApiKey());
         String email = "wrdnhdgdgui@gmail.com";
         return restClient.get()

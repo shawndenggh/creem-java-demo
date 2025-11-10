@@ -1,6 +1,5 @@
 package com.example.creemdemo.model;
 
-import java.math.BigDecimal;
 import lombok.Data;
 
 @Data
